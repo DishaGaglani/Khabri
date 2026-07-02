@@ -242,3 +242,4 @@ The backend exposes the following local REST interface on `http://localhost:5001
 | `/me/wishlist/add` | POST | `Authorization: Bearer <JWT>` | Appends stock ticker to wishlist, launching selenium and agent pipelines. |
 | `/me/wishlist/remove`| POST | `Authorization: Bearer <JWT>` | Removes a stock from the wishlist. |
 | `/me/cache` | GET | `Authorization: Bearer <JWT>` | Pulls all pre-computed ratios, news, signals, and charts for the dashboard. |
+# Khabri
